@@ -1,7 +1,5 @@
 ## Hi, I'm Amal 👋
 
-**AI Engineer at Heu.ai** · Kerala, India
-
 I build practical AI systems: the work around the model. Reliable APIs, retrieval, evaluation and data pipelines, in Python and Rust. I like turning ambiguous problems into software people can inspect, test and use.
 
 **Now:** building applied AI systems with reliable retrieval, evaluation and backend workflows.
